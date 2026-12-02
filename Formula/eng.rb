@@ -5,13 +5,13 @@
 class Eng < Formula
   desc "Personal CLI to help facilitate my normal workflow"
   homepage "https://github.com/eng618/eng"
-  version "1.66.3"
+  version "1.66.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eng618/eng/releases/download/v1.66.3/eng_1.66.3_Darwin_x86_64.tar.gz"
-      sha256 "22e33d679b64cda73f003aeebbb9b28360475e3f8ec225c2495ddf6ca2c94e8f"
+      url "https://github.com/eng618/eng/releases/download/v1.66.4/eng_1.66.4_Darwin_x86_64.tar.gz"
+      sha256 "285befc715f87b9403dca59ba9b5667c6bca2dae43a2d6a20f44a645be42a739"
 
       define_method(:install) do
         bin.install "eng"
@@ -19,8 +19,8 @@ class Eng < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eng618/eng/releases/download/v1.66.3/eng_1.66.3_Darwin_arm64.tar.gz"
-      sha256 "5df070336e2c92ce05501ae74dde60783f0f7be6fb2752285beec44eddbdbc0a"
+      url "https://github.com/eng618/eng/releases/download/v1.66.4/eng_1.66.4_Darwin_arm64.tar.gz"
+      sha256 "0f68c8f3c61ec5fa64f71bc61d52d1bd7d1d2d19f8a222fc83caf88b59598ab3"
 
       define_method(:install) do
         bin.install "eng"
@@ -31,16 +31,16 @@ class Eng < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eng618/eng/releases/download/v1.66.3/eng_1.66.3_Linux_x86_64.tar.gz"
-      sha256 "ab39e19ff75d2c93808bda25dde8a1784fd9fd267e2d5207372a800ae4160934"
+      url "https://github.com/eng618/eng/releases/download/v1.66.4/eng_1.66.4_Linux_x86_64.tar.gz"
+      sha256 "5fc0239cfe229054d80cb0fc7ad8af2ddaf2e908132c6545a8f973003aa6f268"
       define_method(:install) do
         bin.install "eng"
         generate_completions_from_executable(bin/"eng", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eng618/eng/releases/download/v1.66.3/eng_1.66.3_Linux_arm64.tar.gz"
-      sha256 "4e2e6e1db6ca27dd1596d24cdc62be8d10bad95f52834589317c10c85698a449"
+      url "https://github.com/eng618/eng/releases/download/v1.66.4/eng_1.66.4_Linux_arm64.tar.gz"
+      sha256 "5de1ad33a7a8e832339f9c87fc35f152a8d66e8a2934e05edeea4d02e3c10081"
       define_method(:install) do
         bin.install "eng"
         generate_completions_from_executable(bin/"eng", "completion")
